@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "989542065993",
+    "project_id": "turbotaste-2b392",
+    "storage_bucket": "turbotaste-2b392.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989542065993:android:be3367c15345df75309c98",
+        "android_client_info": {
+          "package_name": "com.example.turbotaste_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCw-xh8ETduu2np9Rj-nbxizTGNv5rfnpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
